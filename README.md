@@ -29,7 +29,7 @@ Two Delaware C corporations I founded and run:
 
 ### 2026 in systems
 
-Most of this year went into the operating system for my own work, then into writing it down. **[40 case studies](https://somach.vercel.app/projects)**, each with what forced the architecture and the mistakes worth keeping. A few:
+Most of this year went into the operating system for my own work, then into writing it down. **[40 case studies](https://carlkho.com/projects)**, each with what forced the architecture and the mistakes worth keeping. A few:
 
 | | |
 | :--- | :--- |
@@ -56,9 +56,9 @@ Most of this year went into the operating system for my own work, then into writ
 - **PH100 under 30 (2025)**: Named one of the Philippines' Top 100 emerging innovators.
 
 
-# Think I'm a good fit? [**View Portfolio**](https://www.carlkho.com/)
+# Think I'm a good fit? [**View Portfolio**](https://carlkho.com/)
 [Read Resume](https://gist.github.com/CarlKho-Minerva/1b81b59bee4365c75b0ede595300e330) — I studied in 7 countries for my ComSci + NeuroSci undergrad degree, and graduated May 2026.
 
-[![Carl K](https://github.com/CarlKho-Minerva/CarlKho-Minerva/assets/106736711/cf4c1208-de03-4348-96af-8dd01b437a85)](https://www.carlkho.com/)
+[![Carl K](https://github.com/CarlKho-Minerva/CarlKho-Minerva/assets/106736711/cf4c1208-de03-4348-96af-8dd01b437a85)](https://carlkho.com/)
 
 i somehow ended up in NYC's tallest billboard 🤷‍♂️ I guess it's because of my [sob story](https://carlkho-cvk.medium.com/i-somehow-ended-up-in-new-york-times-squares-tallest-billboard-e05ca35c3792) 

@@ -24,7 +24,7 @@
 
 Two Delaware C corporations I founded and run:
 
-- **Somach Systems, Inc.** — voluntary silent-speech input. A wearable that reads the muscle activity of speech you articulate but never voice, and turns it into text. Evidence so far: a $35 two-channel sEMG rig, 4,033 CSV files, 1.54M datapoints, and a six-class classifier at 51.8% ± 2.8% (N=1).
+- **Somach Systems, Inc.** — voluntary silent-speech input. A wearable that reads the muscle activity of speech you articulate but never voice, and turns it into text. Evidence so far: a $35 two-channel sEMG rig, 4,033 CSV files, 1.54M datapoints, and a six-class classifier at 51.8% ± 2.8% (N=1). Member of [NVIDIA Inception](https://www.nvidia.com/en-us/startups/).
 - **The Mildly Useful Company** — small tools that do one thing. First product shipped: [Bottomless](https://github.com/CarlKho-Minerva), a Chrome extension that captures a full page in one render pass, roughly 100x faster than scroll-and-stitch.
 
 ### 2026 in systems
